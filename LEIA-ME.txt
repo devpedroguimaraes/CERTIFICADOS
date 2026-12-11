@@ -1,0 +1,23 @@
+GERADOR DE CERTIFICADOS - WANESSA CABRAL
+
+ESTRUTURA
+- index.html                 Página e campos do formulário
+- css/style.css              Estilos, responsividade e impressão
+- js/app.js                  Máscara do CPF, posicionamento dos textos e geração do PDF
+- assets/certificado-base.png  Arte do certificado usada como fundo
+
+COMO USAR
+1. Extraia a pasta do ZIP.
+2. Mantenha todos os arquivos e pastas na mesma estrutura.
+3. Abra index.html em um navegador atualizado.
+4. Informe nome, CPF e data.
+5. Clique em Gerar PDF e escolha Salvar como PDF.
+
+OBSERVAÇÕES
+- Os campos são desenhados diretamente sobre a imagem de fundo.
+- A arte-base não é editada pelo formulário.
+- A fonte Great Vibes é carregada do Google Fonts; para reproduzir o nome manuscrito,
+  é necessária conexão com a internet na primeira visualização.
+- O navegador deve permitir a impressão em PDF.
+- A posição e o tamanho do CPF/data foram ajustados no arquivo js/app.js,
+  no objeto POSICOES, em coordenadas da imagem original 1536 x 1024.
